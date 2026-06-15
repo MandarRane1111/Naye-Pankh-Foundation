@@ -20,7 +20,8 @@ body{
     background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
     url("../images/hero.jpg");
     background-size:cover;
-    background-position:center;
+    background-position:center center;
+    background-repeat:no-repeat;
     display:flex;
     align-items:center;
     justify-content:center;
@@ -28,13 +29,6 @@ body{
     text-align:center;
 }
 
-.hero h1{
-    animation:fadeInDown 1s ease;
-}
-
-.hero p{
-    animation:fadeInUp 1s ease;
-}
 
 .card{
     border:none;
@@ -197,8 +191,9 @@ url("../images/hero.jpg");
 @media(max-width:768px){
 
     .hero{
-        min-height:75vh;
+        min-height:100vh;
         padding:20px;
+        background-position: 65% center;
     }
 
     .card img{
@@ -208,6 +203,10 @@ url("../images/hero.jpg");
 }
 
 @media(max-width:576px){
+
+    .hero{
+        background-position: 70% center;
+    }
 
     .hero h1{
         font-size:2rem;

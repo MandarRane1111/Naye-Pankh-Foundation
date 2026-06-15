@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | NayePankh Foundation</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            NayePankh
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="volunteer.html" class="nav-link">Volunteer</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="events.html" class="nav-link active">Events</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="donation.html" class="nav-link">Donate</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+
+            </ul>
+
+            <button id="darkBtn" class="btn btn-warning ms-lg-3">
+                Dark Mode
+            </button>
+
+        </div>
+
+    </div>
+</nav>
+
+<section class="banner">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">
+            Our Events & Campaigns
+        </h1>
+
+        <p class="lead">
+            Participate in social initiatives and create positive change.
+        </p>
+    </div>
+</section>
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+
+                    <img src="images/event1.jpg" class="card-img-top" alt="Food Distribution">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Food Distribution Drive
+                        </h5>
+
+                        <p class="card-text">
+                            Support underprivileged families by distributing food and essential supplies.
+                        </p>
+
+                        <button class="btn btn-success w-100" onclick="registerEvent('Food Distribution Drive')">
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+
+                    <img src="images/event2.jpg" class="card-img-top" alt="Education Program">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Education Awareness Program
+                        </h5>
+
+                        <p class="card-text">
+                            Promote quality education and support children from rural communities.
+                        </p>
+
+                        <button class="btn btn-success w-100" onclick="registerEvent('Education Awareness Program')">
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+
+                    <img src="images/event3.jpg" class="card-img-top" alt="Health Camp">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Health Awareness Camp
+                        </h5>
+
+                        <p class="card-text">
+                            Free medical checkups and healthcare awareness sessions.
+                        </p>
+
+                        <button class="btn btn-success w-100" onclick="registerEvent('Health Awareness Camp')">
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+
+                    <img src="images/event4.png" class="card-img-top" alt="Tree Plantation">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Tree Plantation Drive
+                        </h5>
+
+                        <p class="card-text">
+                            Help make our environment greener through plantation campaigns.
+                        </p>
+
+                        <button class="btn btn-success w-100" onclick="registerEvent('Tree Plantation Drive')">
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+
+                    <img src="images/event5.jpg" class="card-img-top" alt="Women Empowerment">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Women Empowerment Workshop
+                        </h5>
+
+                        <p class="card-text">
+                            Skill development and awareness programs for women empowerment.
+                        </p>
+
+                        <button class="btn btn-success w-100" onclick="registerEvent('Women Empowerment Workshop')">
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+
+                    <img src="images/event6.jpg" class="card-img-top" alt="Blood Donation">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Blood Donation Camp
+                        </h5>
+
+                        <p class="card-text">
+                            Save lives by participating in our blood donation initiative.
+                        </p>
+
+                        <button class="btn btn-success w-100" onclick="registerEvent('Blood Donation Camp')">
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="bg-dark text-white text-center py-4">
+
+    <h5>NayePankh Foundation</h5>
+
+    <p>
+        Creating positive impact through volunteerism and social initiatives.
+    </p>
+
+    <p class="mb-0">
+        © 2026 NayePankh Foundation
+    </p>
+
+</footer>
+
+<script>
+function registerEvent(eventName){
+
+    let registrations =
+    JSON.parse(localStorage.getItem("eventRegistrations")) || [];
+
+    registrations.push({
+        event:eventName,
+        date:new Date().toLocaleDateString()
+    });
+
+    localStorage.setItem(
+        "eventRegistrations",
+        JSON.stringify(registrations)
+    );
+
+    alert("Successfully Registered for " + eventName);
+}
+</script>
+
+<script src="js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    transition:0.3s;
+    overflow-x:hidden;
+}
+
+.navbar-brand{
+    font-size:1.8rem;
+    letter-spacing:1px;
+}
+
+.hero{
+    min-height:90vh;
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("../images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    animation:fadeInDown 1s ease;
+}
+
+.hero p{
+    animation:fadeInUp 1s ease;
+}
+
+.card{
+    border:none;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.btn{
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+section{
+    padding-top:40px;
+    padding-bottom:40px;
+}
+
+footer{
+    margin-top:0;
+}
+
+.form-container{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,.1);
+}
+
+.table{
+    background:white;
+}
+
+.search-box{
+    max-width:500px;
+    margin:auto;
+}
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .navbar{
+    background:#000 !important;
+}
+
+.dark .card{
+    background:#1f1f1f;
+    color:white;
+}
+
+.dark .bg-light{
+    background:#1a1a1a !important;
+    color:white;
+}
+
+.dark .table{
+    color:white;
+}
+
+.dark .form-container{
+    background:#1f1f1f;
+    color:white;
+}
+
+.dark footer{
+    background:#000 !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select{
+    background:#2a2a2a !important;
+    color:white !important;
+    border:1px solid #444;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder{
+    color:#ccc;
+}
+
+.counter-card{
+    border-radius:15px;
+}
+
+.contact-box{
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,.08);
+    height:100%;
+}
+
+.donation-card{
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.banner{
+    min-height:300px;
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("../images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+@keyframes fadeInDown{
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:992px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero{
+        min-height:75vh;
+        padding:20px;
+    }
+
+    .card img{
+        height:200px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .navbar-brand{
+        font-size:1.4rem;
+    }
+
+}
